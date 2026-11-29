@@ -309,7 +309,7 @@ body.present .bsi,body.present .bsi .bi.lg{height:2.7rem;width:2.7rem}
 .sortl{flex:none;display:flex;align-items:center;gap:6px;font-size:.8rem;color:var(--muted)}
 .sortl select{font:inherit;font-size:.9rem;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:0 8px;height:100%;min-height:42px;max-width:150px}
 @media(max-width:380px){.sortl>span{display:none}}
-.nb{display:inline-block;vertical-align:2px;margin-left:8px;font-size:.68rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase;padding:2px 7px;border-radius:999px;background:var(--gold);color:#1b1200}
+.nb{display:inline-block;vertical-align:2px;margin-left:8px;font-size:.68rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase;white-space:nowrap;padding:2px 7px;border-radius:999px;background:var(--gold);color:#1b1200}
 .nb.new{background:var(--pine);color:var(--on)}
 .news{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:12px;padding:9px 12px;margin-bottom:10px;font-size:.88rem;font-weight:600}
 .news .ndot{width:8px;height:8px;border-radius:50%;background:var(--gold);flex:none}
@@ -436,6 +436,10 @@ body.present .bsi,body.present .bsi .bi.lg{height:2.7rem;width:2.7rem}
 .gdc{position:relative}
 .gdl{position:absolute;top:12px;right:12px}
 .gdl .lang button{padding:5px 8px;font-size:.72rem}
+.card .top{align-items:flex-start}
+.card .top .unit{min-width:0;display:flex;flex-wrap:wrap;align-items:center;column-gap:8px;row-gap:4px}
+.card .top .unit .nb{margin-left:0;vertical-align:0}
+.card .top .pill{min-width:0;max-width:58%;white-space:normal;text-align:center;line-height:1.3;padding:3px 10px;border-radius:14px;overflow-wrap:anywhere}
 </style></head><body><div id="app"><noscript><p style="padding:24px;text-align:center">Sila hidupkan JavaScript.</p></noscript></div><div id="sheet" class="sheet" hidden></div><div id="toast" role="status" aria-live="polite"></div><script id="pub" type="application/json">{"v":2,"salt":"xbDsKgEO/tSjC/LQSruIbQ==","it":400000,"b":["agdslyC7EUhhWRhT.+V9n01pzqnP6FzPXyJDLEO1rJwiSSlCmjihnWfBkc0tMJlSSimb8IZ+yNmdhe+TBMTdQeaJucHsnVYO+glBei/0lvCfrviTgLaTRibJJTrXRCRaYx8DZdoUd2bX04BDhuDt1zqXH5UNjZKatwRbIofml2zNKx+oJsBBmCHSwH0Cyqnie/SalkExy6MhIgIAIlZZe8MnmHNiRH0WjQDOUp2lTmK1OaW25WoQWnSeRDVDgeQzx9EnAEqVRB9QmJwYg5T6PhMR8qDdzZc2AvngrIqbrxUb2emsdYeADrz+p3+6B7O8i/RI7+JwfGdn3KnTAG1PpUMAMFklybqqMDqhaAb3flYSatFqGYh6K+L0aMlx6DBrfTyMs/318fFU6dIdSiiFX1RlXpcjmqumfnpflt+lfiTGvK3SN1ma6MhcevlXqe/ivpyu1Aofw390akd/hsujHjQR6dFoPXPO9zItgWXXZuoiPJWSgiDQe46Bb3bOn05vgJTFHTgMw7bbg178E3tPpKEo0iTXdSClqi5QZmbNvigdj8nRtN2EwOHTy/+i50WvmtghpNBz83M9dN+mB2fEzPmJXTeoNJlOT6exfcFUfNpgWK9l0Zg0Cj/gmtG77hWZ0WdmdXbEbmwSJd8tuhcCHiu/qhl7PEESqxDUrPGw1ILk0b6A2XSp56v0yw9lTECwfqnbjYtkeBU3r8zmN5oPibzivkGhQ+TuWUjMzJAQMftKr0NecJQk/n4LtrYBHBQD4TJ/AP+NlaMzrUTZD9NykmJcFrPdIjxOV1rp8657e6BkIKjNjtr5YgibvrXRiJbsrZLTsyL2XtDEEjv1w6dvMRhiObunTsNiEpaIGCATrcFq0muTBwxWzaynu34wZQidUDMP4nsKMrEJT170GaOdMvIGRAmpfU3mLQhzLtoYFdLV2pSHqdKgLhskZn9yxCkYndyJr87N7su0F3IOswkqdZpBo7ATXf9q5WXYGiqsLBIAWBmkK8ckPlBDgDpcXT7Qu/4EFJNdmHVVan7AavPY=","RVbwJ79hNRpIWrUM.1dyxAkH6IQLJdT0rm4bAhvxY6miXfUkObKdwJQaT/tjmem7ZQTLYe9ogbFEmi2V9G5yaWQkoKm6nwTBJF303Pse1NNeDhbJEceLzH0xEdJD8fKZ9bhHtH2DIBMv+fx4m22XHp/JWkx+5m0T4JUHy84Ct09i081jzm+OLjf0mpgzZiHtNPha2YUIWvKXp/scCGZEpZYsEv5gAUiR19rQKrCEveUTFfCUv+/2wlmmD3tY1L3493wJO3eAmIW3vl3GDHHIZh4UxQbCtubkUaQTCIrEQbqVjU2+YvXJHNZoGPIgBRvtNT3lSZ+UBDV5K6zLVK/1U7M5vySbnt8F8/xrvaivNThsZF6BhnzxQdw=="]}</script><script id="main">/* TULUS TRACKER, versi link.
    Admin (pemilik artifact): data penuh disimpan peribadi dalam db di laluan data/users/<id>/, hanya pemilik boleh baca.
    Pemaju/agency: laman ini membawa data setiap pemaju yang disulitkan AES-GCM dengan kunci daripada PIN mereka (PBKDF2).
