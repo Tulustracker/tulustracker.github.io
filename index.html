@@ -499,6 +499,15 @@ body{font-family:"TT Sans",system-ui,-apple-system,"Segoe UI",Roboto,"PingFang S
 .kb-chip{display:inline-flex;align-items:center;gap:4px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:5px 11px;font:inherit;font-size:.84rem;font-weight:600;cursor:pointer}
 .kb-chip svg{width:13px;height:13px;fill:#f8c010;stroke:#c98f00;stroke-width:1.8}
 @media(prefers-reduced-motion:reduce){.starbtn[aria-pressed=true] svg{animation:none}.kb-card{transition:none}}
+/* Prestasi proses: boleh dilipat */
+.perf .perfsum{display:flex;align-items:center;justify-content:space-between;gap:10px;list-style:none;cursor:pointer;font-size:1.05rem;font-weight:700;padding:2px 0;-webkit-tap-highlight-color:transparent}
+.perf .perfsum::-webkit-details-marker{display:none}
+.perf .chev{flex:none;width:22px;height:22px;fill:none;stroke:var(--muted);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .25s ease}
+.perf[open] .chev{transform:rotate(180deg)}
+.perf[open] .perfsum{margin-bottom:4px}
+.perf[open] .perfb{animation:perfIn .28s ease-out}
+@keyframes perfIn{from{opacity:0;transform:translateY(-6px)}}
+@media(prefers-reduced-motion:reduce){.perf .chev{transition:none}.perf[open] .perfb{animation:none}}
 </style></head><body><div id="app"><noscript><p style="padding:24px;text-align:center">Sila hidupkan JavaScript.</p></noscript></div><div id="sheet" class="sheet" hidden></div><div id="toast" role="status" aria-live="polite"></div><script id="pub" type="application/json">{"v":2,"salt":"D2nevqSDjPbxYTIxC1xAeA==","it":400000,"b":["BifQYKm2sMHtF6Cx.TwN0qnwz706ZEOY/Ax4cdNEsq6mP7gq72GlO7r6/hvdnNQUK0nHyYzqRxK5spJttwDCn42ayBiaIxz10sK+2KHiTjTyHA9d1jbgswYZbUx25fJ2QWiyyawsXwI3joST9eB/EPEuYSKyOMNxqOrLRzkHmL0WgktJ97PR5kbz4DyAdM5YGQp3JZ8WXRmpotRdPLkAVQ2cx0LsKSR2zvQ2h7bf5aLryWs36V6XLv/1pgUNF2/SONsThoIj5ANgi9M46oKvHpO9CGuvOKv0xE5S4Mf8ZJ9OKgzWjyXU9v4S2jVJiYPN28fHGJQi+Kt4MKKJbyxu5xO+XH9X5314M6qTQ1MvXXQA6rwGvgET/O8cOKXrtj+79Wg==","jPXN8VVOF5Go/CZg.kybbIsOZc1W0VGSfYf5Q6VCCkz86LLnL/dMrizT1PowAoWl1hp3LTcuc+SKaCTaHF06Dj5bunm7y+OBi2NtXFxJrcU5FpA5zgO2dH6gm7YcO7MtlNoVNax9L/xeo1c6TjlN0455gsDXceSPhVLeH5JAVF0POh0k3WncWJFmw2ybiAr+akLsLCWmIL71CrYKeGElI6TfS8y5D4Yfd1z/q6Oz7ZS9H1Rds2ySk5VLkpeyy+mfZo2ilDkqi0rVZrnFdk2UEOEjTRGwIjSp6/YgeiHBNhCpXBdoDq6FIMFRgLd9+ydfLt6N4SFI4/CZOAa+/0WmthzsYIolJUiZGe3S9TU9AE7k2IKZlPKp6gA1dNZjFD6womSp6qUbP/INgDvAPryxAgg2nfvWm6UCEUMfy/1rs1Wl74qe6PK7nrJwd/xRR5Mi3YmAYDUf9WhcFY9yXXTrY1RRT252KgCzGfVri01EQlJlAPlj8Pp3cB1zCWMpFzwBgVAZ+0Il4qr0zfe598m8pC8I9/UviqibGIvhwFMbCQoLnomVLMDPT52EQgAu22P1dqhtXP4rJy8dZFTR1yE/oM+GOgqx3MQX4aY2gJkYXRJtpBPtjuwg41m190t79k8Wj/tixt+8CHms/mj4gYCZ2sOemf5chT6tDnxIzBF5tk/jFSpAOX+XhzM2Wt/cZSqf+c5yHj69TKFbteRxpx1fjFFdXQZ2oQdR4MRFUJVc+UWRFCSeu7JgpzuWuS7TyxqfWWBYihabcugeAxvLAZQ80ryfCt+iKcHACaWbviidgqCZE9zr6m447A+p8HkovFZAnwqelNSrDGaTPiOB9pMGWkMDYNa5rk8eNM+sus9f8kQGstGsBPEJBp7zoPMBTlFYiVdhmQQuGe8bOFfP4q2DpGTTzviqlYd+IwNoMi2MY+3jfWUB1X9JW0JaSfMQwsB/TQlSzg2JmC/xoELgN2UITDXOcZvY+Vi5g6gwyN68KseKLHTlr1dnGnQtbngV8tPYp92jPZlc8NToeyCdxF6+W5SL+2jlwOQQtt2DUk92LSlMVw5HEC2zp3djwlHloYiqNA/o/fJduNZAfZCXEyQpdgcOB","tfCr6CkcHWUpjb4e.b0FwwfUp1yDmylw5jRi/D1VtpZr9NtvAuW/2YipQKQvf5n+Ir4mGSy0k2llQgKEhskFTv5goB9CBajgIGLt+pO9l8jOhk70J1NGWDHzdPEOPVPjdRhnpZ4YviCG/gOV0n/vVgyfKUVpnxwkpjyMhBUxToYlj0haDoDNLBbxUKBLaf8t4TLrMk1BEqo0UHSTl2Kz5sjJ7XjSfr1fduVfaB6lI1GM6tdHdNKac2FuG6bJB2se8xrQBx9F43EbZudpMtqmqJ8iGeKXwaEE+UpIU0rJqbMaeGa2z8yfUEyCzy+L6qiypaAXSzvNWt6YiMTnVxVIwROa9bPjTdyjcUpfJ14P7rVxPio0qtcyLQA=="]}</script><script id="main">/* TULUS TRACKER, versi link.
    Admin (pemilik artifact): data penuh disimpan peribadi dalam db di laluan data/users/<id>/, hanya pemilik boleh baca.
    Pemaju/agency: laman ini membawa data setiap pemaju yang disulitkan AES-GCM dengan kunci daripada PIN mereka (PBKDF2).
@@ -911,14 +920,17 @@ function monthDone(list){
   for(let k=5;k>=0;k--){const d=new Date(now.getFullYear(),now.getMonth()-k,1),e=new Date(d.getFullYear(),d.getMonth()+1,1);out.push({d,n:list.filter(c=>!c.x&&(c.log||[]).some(x=>x.s===L&&x.t>=+d&&x.t<+e)).length})}
   return out;
 }
+/* Prestasi proses dilipat secara lalai; pilihan buka/tutup diingat supaya kekal selepas paparan dikemas kini. */
+let PERFOPEN=(()=>{try{return localStorage.getItem('tt-perf')==='1'}catch(e){return false}})();
+document.addEventListener('toggle',e=>{const d=e.target;if(d&&d.classList&&d.classList.contains('perf')){PERFOPEN=d.open;try{localStorage.setItem('tt-perf',PERFOPEN?'1':'0')}catch(x){}}},true);
 function perfCard(list){
   const av=stageAvg(list),rows0=av.map((v,i)=>[i,v]).filter(r=>r[1]!==null),rows=rows0.some(r=>r[1]>=1)?rows0:[],mo=monthDone(list),tot=mo.reduce((a,m)=>a+m.n,0);
   if(!rows.length&&!tot)return '';
   const mx=Math.max(1,...rows.map(r=>r[1])),dl=v=>v<1?t('lt1'):t('days',Math.round(v));
-  let h=`<section class="box perf"><h3>${t('perfH')}</h3>`;
+  let h=`<details class="box perf"${PERFOPEN?' open':''}><summary class="perfsum"><span>${t('perfH')}</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="perfb">`;
   if(rows.length)h+=`<p class="ph">${t('avgH')}</p><ul class="bars sbars">${rows.map(([i,v])=>`<li title="${esc(stg(i))}: ${dl(v)}"><span class="bl">${esc(stg(i))}</span><span class="bt"><i style="width:${Math.max(3,v/mx*100).toFixed(1)}%"></i></span><span class="bv">${dl(v)}</span></li>`).join('')}</ul><p class="note">${t('avgN')}</p>`;
   if(tot){const mm=Math.max(1,...mo.map(m=>m.n));h+=`<p class="ph">${t('monH')} <em>· ${t('monN')}</em></p><div class="mbars">${mo.map(m=>`<div class="mb" title="${m.d.toLocaleDateString(loc(),{month:'long',year:'numeric'})}: ${m.n}"><b>${m.n||''}</b><div class="mc"><i style="height:${m.n?Math.max(6,m.n/mm*100):0}%"></i></div><span>${m.d.toLocaleDateString(loc(),{month:'short'})}</span></div>`).join('')}</div>`}
-  return h+'</section>';
+  return h+'</div></details>';
 }
 const relist=()=>{const l=$('list');if(l){const x=l.querySelector('.board'),sx=x?x.scrollLeft:0;l.innerHTML=listHtml();l.classList.add('still');const y=l.querySelector('.board');if(y&&sx)y.scrollLeft=sx}};
 function listHtml(){
